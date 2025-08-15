@@ -1,1 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Auto Ad Loop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  html, body { margin:0; padding:0; height:100%; }
+  iframe { width:100%; height:100%; border:none; }
+</style>
+<script>
+function reloadAd() {
+    document.getElementById("adframe").src = document.getElementById("adframe").src;
+}
+setInterval(reloadAd, 40000); // reload every 40 seconds
+</script>
+</head>
+<body>
+<iframe id="adframe" src="YOUR_CPALEAD_LINK"></iframe>
+</body>
+</html>
 
